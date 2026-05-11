@@ -1,0 +1,12 @@
+# Compiled binaries
+vulnerable
+secure
+vulnerable_asan
+
+# Object files
+*.o
+*.out
+
+# OS files
+.DS_Store
+Thumbs.db
